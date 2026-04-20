@@ -1,0 +1,70 @@
+############################
+# Python cache
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+############################
+# Virtual environments
+############################
+venv/
+env/
+my_env/
+.venv/
+
+############################
+# Environment variables (VERY IMPORTANT for API keys)
+############################
+.env
+.env.*
+*.env
+
+############################
+# ChromaDB (your vector DB)
+############################
+chroma/
+chromadb/
+*.chroma
+
+############################
+# Hugging Face cache
+############################
+.cache/
+huggingface/
+
+############################
+# Gradio temporary files
+############################
+gradio_cached_examples/
+tmp/
+
+############################
+# Build / packaging
+############################
+build/
+dist/
+*.egg-info/
+.eggs/
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# IDE settings
+############################
+.vscode/
+.idea/
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
